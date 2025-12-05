@@ -1,7 +1,5 @@
 import 'package:flutter/material.dart';
 
-import 'package:flutter/material.dart';
-
 class MyLogin extends StatefulWidget {
   const MyLogin({super.key});
 

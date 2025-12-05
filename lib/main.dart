@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
 import 'pages/login_page.dart';
 
-void main() {
+main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
   runApp(const MyApp());
 }
 
