@@ -66,4 +66,5 @@ class DefaultFirebaseOptions {
     projectId: 'my-flutter-project-id',
     storageBucket: 'my-flutter-project-id.firebasestorage.app',
   );
+
 }
